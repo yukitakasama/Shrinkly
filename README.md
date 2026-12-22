@@ -204,3 +204,7 @@ git reset --hard v0.2.0                             # 回到发布版本
 ## 11. 范围内不做
 
 视频剪辑 / 裁剪 / 合流 / 字幕烧录 / 滤镜链编辑器、HDR→SDR 色调映射、网络串流与 DRM 输入、自动下载 ffmpeg 二进制、macOS / Linux 安装包、多用户 / 远程访问。
+
+## 许可证
+
+[Yukitakasama Public License 1.0（YKPL-1.0）](https://github.com/yukitakasama/yukitakasama-public-license/blob/main/LICENSE)，以中文正式文本为准。此前版本在 package.json 中声明为 [MIT](LICENSE-MIT)；当前及后续版本按 YKPL 1.0 发布。见 [LICENSE](LICENSE) 和 [NOTICE](NOTICE)。
